@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header id="site-header"></header>
+
+    <main id="top">
+        <h1>Оставить отзыв</h1>
+
+        <p class="intro">
+            Поделитесь впечатлением об информационном сайте о Лондоне.
+        </p>
+
+        <div class="form-box">
+            <form action="https://www.bing.com/search" method="GET" target="_blank">
+
+                <input
+                    type="hidden"
+                    name="q"
+                    value="Отзыв об информационном сайте о Лондоне"
+                >
+
+                <label for="visitor-name">Ваше имя</label>
+                <input
+                    type="text"
+                    id="visitor-name"
+                    name="visitor_name"
+                    placeholder="Введите ваше имя"
+                    required
+                >
+
+                <label for="visitor-age">Ваш возраст</label>
+                <input
+                    type="number"
+                    id="visitor-age"
+                    name="visitor_age"
+                    min="1"
+                    max="120"
+                    placeholder="Введите ваш возраст"
+                    required
+                >
+
+                <p>Хотели бы вы посетить Лондон?</p>
+
+                <label class="radio-line">
+                    <input type="radio" name="site_opinion" value="Да" required>
+                    Да
+                </label>
+
+                <label class="radio-line">
+                    <input type="radio" name="site_opinion" value="Нет">
+                    Нет
+                </label>
+
+                <label class="radio-line">
+                    <input type="radio" name="site_opinion" value="Уже был(а) там">
+                    Уже был(а) там
+                </label>
+
+                <label for="review">Ваш отзыв</label>
+                <textarea
+                    id="review"
+                    name="review_text"
+                    rows="5"
+                    placeholder="Напишите свой отзыв..."
+                    required
+                ></textarea>
+
+                <button type="submit">Отправить отзыв</button>
+
+            </form>
+        </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+</body>
+</html>
