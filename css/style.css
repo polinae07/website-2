@@ -256,29 +256,22 @@ footer {
     color: #777;
     border-top: 1px solid #e8e5df;
 }
-
-@media (max-width: 700px) {
-    .nav {
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
+@media (min-width: 701px) and (max-width: 1024px) {
     main {
-        padding: 28px 16px 50px;
+        padding: 36px 22px 60px;
     }
 
     .hero {
-        min-height: 390px;
-        padding: 25px;
+        min-height: 400px;
+        padding: 36px;
     }
 
-    .facts,
-    .cards,
-    .people {
-        grid-template-columns: 1fr;
+    .facts {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .card img {
-        height: 210px;
+    .nav {
+        flex-wrap: wrap;
+        gap: 16px;
     }
 }
